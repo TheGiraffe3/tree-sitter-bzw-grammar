@@ -1,0 +1,39 @@
+{
+  "$schema": "https://tree-sitter.github.io/tree-sitter/assets/schemas/config.schema.json",
+  "grammars": [
+    {
+      "name": "bzw_highlighter",
+      "camelcase": "BZWHighlighter",
+      "title": "BZW Highlighter",
+      "scope": "source.bzw_highlighter",
+      "file-types": [
+        "bzw"
+      ],
+      "injection-regex": "^bzw_highlighter$",
+      "class-name": "TreeSitterBzwHighlighter"
+    }
+  ],
+  "metadata": {
+    "version": "0.1.0",
+    "license": "MIT",
+    "description": "A tree-sitter grammar for BZFlag map files.",
+    "authors": [
+      {
+        "name": "Loymdayddaud"
+      }
+    ],
+    "links": {
+      "repository": "https://github.com/TheGiraffe3/tree-sitter-bzw-grammar"
+    }
+  },
+  "bindings": {
+    "c": false,
+    "go": false,
+    "java": false,
+    "node": false,
+    "python": false,
+    "rust": true,
+    "swift": false,
+    "zig": false
+  }
+}
