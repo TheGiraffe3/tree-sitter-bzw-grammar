@@ -17,11 +17,11 @@ export default grammar({
 
 	conflicts: $ => [
 		[$.simple_body],
-		[$.suffixed_body],
 		[$.suffixed_close],
 		[$.simple_body, $.suffixed_body],
 		[$.end_tail],
 		[$.nested_header, $.flag_line],
+		[$.nested_header, $.value_line],
 		[$.line_gap],
 	],
 
@@ -58,14 +58,30 @@ export default grammar({
 		),
 
 		suffixed_body: $ => choice(
-			seq(repeat1($.flag_line), optional($.value_line), repeat($.flag_line), optional($.value_line), repeat($.flag_line)),
-			seq($.value_line, repeat($.flag_line), optional($.value_line), repeat($.flag_line)),
+			repeat1($.flag_line),
+			seq(
+				repeat($.flag_line),
+				$.value_line,
+				repeat($.flag_line),
+				optional(seq(
+					$.value_line,
+					repeat($.flag_line),
+					optional(seq(
+						$.value_line,
+						repeat($.flag_line),
+					)),
+				)),
+			),
 		),
 
 		header_one: $ => seq(alias($.word, $.object), $.line_gap),
 		header_two: $ => seq(alias($.word, $.object), alias($.word, $.object), $.line_gap),
 		flag_header: $ => seq(alias($.flag_word, $.object), repeat(alias($.word, $.value)), $.line_gap),
-		nested_header: $ => seq(alias($.word, $.object), $.line_gap),
+		nested_header: $ => seq(
+			alias($.word, $.object),
+			optional(alias($.word, $.object)),
+			$.line_gap,
+		),
 
 		value_line: $ => choice(
 			seq(alias($.flag_word, $.keyword), repeat1(alias($.word, $.value)), $.line_gap),
