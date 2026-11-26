@@ -5,12 +5,12 @@
     "fields": {}
   },
   {
-    "type": "keyword",
+    "type": "object",
     "named": true,
     "fields": {}
   },
   {
-    "type": "object",
+    "type": "singletoken",
     "named": true,
     "fields": {}
   },
@@ -40,6 +40,10 @@
           "named": true
         },
         {
+          "type": "singletoken",
+          "named": true
+        },
+        {
           "type": "value",
           "named": true
         }
@@ -54,6 +58,10 @@
     "type": "comment",
     "named": true,
     "extra": true
+  },
+  {
+    "type": "keyword",
+    "named": true
   },
   {
     "type": "value",

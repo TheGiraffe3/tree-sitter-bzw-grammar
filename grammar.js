@@ -6,6 +6,7 @@
  *          - object
  *          - keyword
  *          - value
+ *          - singletoken
  *          - bzdbvariable
  *          - end
  *          - comment
@@ -72,6 +73,13 @@ const OBJECTS = [
   'wwzone', // wwzones, official
 ]
 
+const SINGLE_TOKENS = [
+  'drivethrough',
+  'passable',
+  'ricochet',
+  'shootthrough',
+]
+
 export default grammar({
   name: "bzw",
 
@@ -93,7 +101,7 @@ export default grammar({
 
     _first_word: $ => choice(
       $.object,
-      $.keyword,
+      $._keyword_candidate,
       $.end,
     ),
 
@@ -119,6 +127,13 @@ export default grammar({
     _number: $ => alias(/-?(\d+(\.\d*)?|\.\d+)/, $.value),
     _word: $ => alias(/[^\s#]+/, $.value),
 
-    keyword: $ => /[^\s#]+/,
+    _single_token_map: $ => choice(
+      ...SINGLE_TOKENS.map(capitalize)
+    ),
+
+    _keyword_candidate: $ => choice(
+      alias($._single_token_map, $.singletoken),
+      alias(/[^\s#]+/, $.keyword),
+    )
   }
 });

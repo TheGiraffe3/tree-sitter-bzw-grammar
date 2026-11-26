@@ -52,7 +52,7 @@
         },
         {
           "type": "SYMBOL",
-          "name": "keyword"
+          "name": "_keyword_candidate"
         },
         {
           "type": "SYMBOL",
@@ -583,9 +583,77 @@
       "named": true,
       "value": "value"
     },
-    "keyword": {
-      "type": "PATTERN",
-      "value": "[^\\s#]+"
+    "_single_token_map": {
+      "type": "CHOICE",
+      "members": [
+        {
+          "type": "TOKEN",
+          "content": {
+            "type": "PREC",
+            "value": 1,
+            "content": {
+              "type": "PATTERN",
+              "value": "[dD][rR][iI][vV][eE][tT][hH][rR][oO][uU][gG][hH]"
+            }
+          }
+        },
+        {
+          "type": "TOKEN",
+          "content": {
+            "type": "PREC",
+            "value": 1,
+            "content": {
+              "type": "PATTERN",
+              "value": "[pP][aA][sS][sS][aA][bB][lL][eE]"
+            }
+          }
+        },
+        {
+          "type": "TOKEN",
+          "content": {
+            "type": "PREC",
+            "value": 1,
+            "content": {
+              "type": "PATTERN",
+              "value": "[rR][iI][cC][oO][cC][hH][eE][tT]"
+            }
+          }
+        },
+        {
+          "type": "TOKEN",
+          "content": {
+            "type": "PREC",
+            "value": 1,
+            "content": {
+              "type": "PATTERN",
+              "value": "[sS][hH][oO][oO][tT][tT][hH][rR][oO][uU][gG][hH]"
+            }
+          }
+        }
+      ]
+    },
+    "_keyword_candidate": {
+      "type": "CHOICE",
+      "members": [
+        {
+          "type": "ALIAS",
+          "content": {
+            "type": "SYMBOL",
+            "name": "_single_token_map"
+          },
+          "named": true,
+          "value": "singletoken"
+        },
+        {
+          "type": "ALIAS",
+          "content": {
+            "type": "PATTERN",
+            "value": "[^\\s#]+"
+          },
+          "named": true,
+          "value": "keyword"
+        }
+      ]
     }
   },
   "extras": [
