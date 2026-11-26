@@ -604,6 +604,17 @@
             "value": 1,
             "content": {
               "type": "PATTERN",
+              "value": "[nN][oO][rR][aA][dD][aA][rR]"
+            }
+          }
+        },
+        {
+          "type": "TOKEN",
+          "content": {
+            "type": "PREC",
+            "value": 1,
+            "content": {
+              "type": "PATTERN",
               "value": "[pP][aA][sS][sS][aA][bB][lL][eE]"
             }
           }

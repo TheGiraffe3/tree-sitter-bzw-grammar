@@ -75,6 +75,7 @@ const OBJECTS = [
 
 const SINGLE_TOKENS = [
   'drivethrough',
+  'noradar',
   'passable',
   'ricochet',
   'shootthrough',
