@@ -1,343 +1,21 @@
 [
   {
-    "type": "block",
+    "type": "end",
     "named": true,
-    "fields": {},
-    "children": {
-      "multiple": true,
-      "required": true,
-      "types": [
-        {
-          "type": "define_close",
-          "named": true
-        },
-        {
-          "type": "flag_header",
-          "named": true
-        },
-        {
-          "type": "flat_body",
-          "named": true
-        },
-        {
-          "type": "header_one",
-          "named": true
-        },
-        {
-          "type": "header_two",
-          "named": true
-        },
-        {
-          "type": "nested_item",
-          "named": true
-        },
-        {
-          "type": "nested_suffixed_block",
-          "named": true
-        },
-        {
-          "type": "plain_close",
-          "named": true
-        },
-        {
-          "type": "simple_body",
-          "named": true
-        }
-      ]
-    }
+    "fields": {}
   },
   {
-    "type": "define_close",
+    "type": "keyword",
     "named": true,
-    "fields": {},
-    "children": {
-      "multiple": true,
-      "required": true,
-      "types": [
-        {
-          "type": "end",
-          "named": true
-        },
-        {
-          "type": "line_gap",
-          "named": true
-        }
-      ]
-    }
+    "fields": {}
   },
   {
-    "type": "end_tail",
+    "type": "object",
     "named": true,
-    "fields": {},
-    "children": {
-      "multiple": false,
-      "required": false,
-      "types": [
-        {
-          "type": "comment",
-          "named": true
-        }
-      ]
-    }
+    "fields": {}
   },
   {
-    "type": "flag_header",
-    "named": true,
-    "fields": {},
-    "children": {
-      "multiple": true,
-      "required": true,
-      "types": [
-        {
-          "type": "line_gap",
-          "named": true
-        },
-        {
-          "type": "object",
-          "named": true
-        },
-        {
-          "type": "value",
-          "named": true
-        }
-      ]
-    }
-  },
-  {
-    "type": "flag_line",
-    "named": true,
-    "fields": {},
-    "children": {
-      "multiple": true,
-      "required": true,
-      "types": [
-        {
-          "type": "keyword",
-          "named": true
-        },
-        {
-          "type": "line_gap",
-          "named": true
-        }
-      ]
-    }
-  },
-  {
-    "type": "flat_body",
-    "named": true,
-    "fields": {},
-    "children": {
-      "multiple": true,
-      "required": true,
-      "types": [
-        {
-          "type": "flag_line",
-          "named": true
-        },
-        {
-          "type": "prefixed_flag_line",
-          "named": true
-        },
-        {
-          "type": "value_line",
-          "named": true
-        }
-      ]
-    }
-  },
-  {
-    "type": "header_one",
-    "named": true,
-    "fields": {},
-    "children": {
-      "multiple": true,
-      "required": true,
-      "types": [
-        {
-          "type": "line_gap",
-          "named": true
-        },
-        {
-          "type": "object",
-          "named": true
-        }
-      ]
-    }
-  },
-  {
-    "type": "header_two",
-    "named": true,
-    "fields": {},
-    "children": {
-      "multiple": true,
-      "required": true,
-      "types": [
-        {
-          "type": "line_gap",
-          "named": true
-        },
-        {
-          "type": "object",
-          "named": true
-        }
-      ]
-    }
-  },
-  {
-    "type": "line_gap",
-    "named": true,
-    "fields": {},
-    "children": {
-      "multiple": true,
-      "required": false,
-      "types": [
-        {
-          "type": "comment",
-          "named": true
-        }
-      ]
-    }
-  },
-  {
-    "type": "nested_header",
-    "named": true,
-    "fields": {},
-    "children": {
-      "multiple": true,
-      "required": true,
-      "types": [
-        {
-          "type": "line_gap",
-          "named": true
-        },
-        {
-          "type": "object",
-          "named": true
-        }
-      ]
-    }
-  },
-  {
-    "type": "nested_item",
-    "named": true,
-    "fields": {},
-    "children": {
-      "multiple": true,
-      "required": true,
-      "types": [
-        {
-          "type": "line_gap",
-          "named": true
-        },
-        {
-          "type": "nested_plain_block",
-          "named": true
-        },
-        {
-          "type": "nested_suffixed_block",
-          "named": true
-        }
-      ]
-    }
-  },
-  {
-    "type": "nested_plain_block",
-    "named": true,
-    "fields": {},
-    "children": {
-      "multiple": true,
-      "required": true,
-      "types": [
-        {
-          "type": "nested_header",
-          "named": true
-        },
-        {
-          "type": "nested_item",
-          "named": true
-        },
-        {
-          "type": "nested_suffixed_block",
-          "named": true
-        },
-        {
-          "type": "plain_close",
-          "named": true
-        },
-        {
-          "type": "simple_body",
-          "named": true
-        }
-      ]
-    }
-  },
-  {
-    "type": "nested_suffixed_block",
-    "named": true,
-    "fields": {},
-    "children": {
-      "multiple": true,
-      "required": true,
-      "types": [
-        {
-          "type": "nested_header",
-          "named": true
-        },
-        {
-          "type": "suffixed_body",
-          "named": true
-        },
-        {
-          "type": "suffixed_close",
-          "named": true
-        }
-      ]
-    }
-  },
-  {
-    "type": "plain_close",
-    "named": true,
-    "fields": {},
-    "children": {
-      "multiple": true,
-      "required": true,
-      "types": [
-        {
-          "type": "end",
-          "named": true
-        },
-        {
-          "type": "end_tail",
-          "named": true
-        },
-        {
-          "type": "line_gap",
-          "named": true
-        }
-      ]
-    }
-  },
-  {
-    "type": "prefixed_flag_line",
-    "named": true,
-    "fields": {},
-    "children": {
-      "multiple": true,
-      "required": true,
-      "types": [
-        {
-          "type": "keyword",
-          "named": true
-        },
-        {
-          "type": "line_gap",
-          "named": true
-        }
-      ]
-    }
-  },
-  {
-    "type": "program",
+    "type": "source_file",
     "named": true,
     "root": true,
     "fields": {},
@@ -346,87 +24,19 @@
       "required": false,
       "types": [
         {
-          "type": "block",
+          "type": "bzdbvariable",
           "named": true
         },
-        {
-          "type": "line_gap",
-          "named": true
-        }
-      ]
-    }
-  },
-  {
-    "type": "simple_body",
-    "named": true,
-    "fields": {},
-    "children": {
-      "multiple": true,
-      "required": true,
-      "types": [
-        {
-          "type": "flag_line",
-          "named": true
-        },
-        {
-          "type": "value_line",
-          "named": true
-        }
-      ]
-    }
-  },
-  {
-    "type": "suffixed_body",
-    "named": true,
-    "fields": {},
-    "children": {
-      "multiple": true,
-      "required": true,
-      "types": [
-        {
-          "type": "flag_line",
-          "named": true
-        },
-        {
-          "type": "value_line",
-          "named": true
-        }
-      ]
-    }
-  },
-  {
-    "type": "suffixed_close",
-    "named": true,
-    "fields": {},
-    "children": {
-      "multiple": true,
-      "required": true,
-      "types": [
         {
           "type": "end",
           "named": true
         },
         {
-          "type": "line_gap",
-          "named": true
-        }
-      ]
-    }
-  },
-  {
-    "type": "value_line",
-    "named": true,
-    "fields": {},
-    "children": {
-      "multiple": true,
-      "required": true,
-      "types": [
-        {
           "type": "keyword",
           "named": true
         },
         {
-          "type": "line_gap",
+          "type": "object",
           "named": true
         },
         {
@@ -437,21 +47,13 @@
     }
   },
   {
+    "type": "bzdbvariable",
+    "named": true
+  },
+  {
     "type": "comment",
     "named": true,
     "extra": true
-  },
-  {
-    "type": "end",
-    "named": true
-  },
-  {
-    "type": "keyword",
-    "named": true
-  },
-  {
-    "type": "object",
-    "named": true
   },
   {
     "type": "value",
