@@ -75,6 +75,7 @@ const OBJECTS = [
   'flagstayzone', // flagStay, official
   'timeddeathzone', // timedDeathZones, Loymdayddaud
   'wwzone', // wwzones, official
+  'teleport', // unreleased plugin, Loymdayddaud
 ]
 
 // A list of tokens that don't have a value and
@@ -85,6 +86,12 @@ const SINGLE_TOKENS = [
   'passable',
   'ricochet',
   'shootthrough',
+  // A few single-word-tokens that aren't
+  // part of official objects.
+  'noflagrestriction',
+  'message',
+  'deathmessage',
+  'escapemessage',
 ]
 
 // The actual grammar.
