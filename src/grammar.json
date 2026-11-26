@@ -372,6 +372,17 @@
             "value": 1,
             "content": {
               "type": "PATTERN",
+              "value": "[fF][aA][cC][eE]"
+            }
+          }
+        },
+        {
+          "type": "TOKEN",
+          "content": {
+            "type": "PREC",
+            "value": 1,
+            "content": {
+              "type": "PATTERN",
               "value": "[dD][eE][fF][iI][nN][eE]"
             }
           }

@@ -46,6 +46,8 @@ const OBJECTS = [
   'material',
   'physics',
   'transform',
+  // Mesh parts.
+  'face',
   // Special objects.
   'define',
   'group',
