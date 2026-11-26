@@ -94,6 +94,13 @@ const SINGLE_TOKENS = [
   'escapemessage',
 ]
 
+// A list of words that will be used as
+// keywords instead of objects regardless
+// of the OBJECTS array.
+const KEYWORD_NOT_OBJECT = [
+  'zoneflag',
+]
+
 // The actual grammar.
 export default grammar({
   name: "bzw",
@@ -133,7 +140,13 @@ export default grammar({
     comment: $ => token(seq('#', /[^\r\n]*/)),
 
     object: $ => choice(
-      ...OBJECTS.map(capitalize)
+      alias(
+        ...KEYWORD_NOT_OBJECT.map(capitalize),
+        $.keyword,
+      ),
+      choice(
+        ...OBJECTS.map(capitalize)
+      )
     ),
 
     // Word and number have underscores and alias to data since they.
