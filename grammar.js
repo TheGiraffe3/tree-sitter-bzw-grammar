@@ -14,16 +14,20 @@
 
 /// <reference types="tree-sitter-cli/dsl" />
 
+// Allows case insensitivity for
+// whatever the user hands us.
 const capitalize = word => token(prec(1, new RegExp(
   word.split('').map(c => `[${c.toLowerCase()}${c.toUpperCase()}]`).join('')
 )));
 
+// A list of end words that can be highlighted differently.
 const END_WORDS = [
   'end',
   'enddef',
   'endface',
 ]
 
+// A list of objects to be highlighted differently.
 const OBJECTS = [
   // 1.x objects.
   'box',
@@ -73,6 +77,8 @@ const OBJECTS = [
   'wwzone', // wwzones, official
 ]
 
+// A list of tokens that don't have a value and
+// should be highlighted in a different color.
 const SINGLE_TOKENS = [
   'drivethrough',
   'noradar',
@@ -81,6 +87,7 @@ const SINGLE_TOKENS = [
   'shootthrough',
 ]
 
+// The actual grammar.
 export default grammar({
   name: "bzw",
 
@@ -124,7 +131,7 @@ export default grammar({
 
     // Word and number have underscores and alias to data since they.
     // do the same thing Could potentially remove underscores to have
-    // them highlighted differently in the future.
+    // them highlighted differently in the future, if wanted.
     _number: $ => alias(/-?(\d+(\.\d*)?|\.\d+)/, $.value),
     _word: $ => alias(/[^\s#]+/, $.value),
 
