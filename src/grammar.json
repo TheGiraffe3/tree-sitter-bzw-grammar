@@ -636,7 +636,29 @@
             "value": 1,
             "content": {
               "type": "PATTERN",
+              "value": "[nN][oO][lL][iI][gG][hH][tT][iI][nN][gG]"
+            }
+          }
+        },
+        {
+          "type": "TOKEN",
+          "content": {
+            "type": "PREC",
+            "value": 1,
+            "content": {
+              "type": "PATTERN",
               "value": "[nN][oO][rR][aA][dD][aA][rR]"
+            }
+          }
+        },
+        {
+          "type": "TOKEN",
+          "content": {
+            "type": "PREC",
+            "value": 1,
+            "content": {
+              "type": "PATTERN",
+              "value": "[nN][oO][sS][hH][aA][dD][oO][wW]"
             }
           }
         },
@@ -670,50 +692,6 @@
             "content": {
               "type": "PATTERN",
               "value": "[sS][hH][oO][oO][tT][tT][hH][rR][oO][uU][gG][hH]"
-            }
-          }
-        },
-        {
-          "type": "TOKEN",
-          "content": {
-            "type": "PREC",
-            "value": 1,
-            "content": {
-              "type": "PATTERN",
-              "value": "[nN][oO][fF][lL][aA][gG][rR][eE][sS][tT][rR][iI][cC][tT][iI][oO][nN]"
-            }
-          }
-        },
-        {
-          "type": "TOKEN",
-          "content": {
-            "type": "PREC",
-            "value": 1,
-            "content": {
-              "type": "PATTERN",
-              "value": "[mM][eE][sS][sS][aA][gG][eE]"
-            }
-          }
-        },
-        {
-          "type": "TOKEN",
-          "content": {
-            "type": "PREC",
-            "value": 1,
-            "content": {
-              "type": "PATTERN",
-              "value": "[dD][eE][aA][tT][hH][mM][eE][sS][sS][aA][gG][eE]"
-            }
-          }
-        },
-        {
-          "type": "TOKEN",
-          "content": {
-            "type": "PREC",
-            "value": 1,
-            "content": {
-              "type": "PATTERN",
-              "value": "[eE][sS][cC][aA][pP][eE][mM][eE][sS][sS][aA][gG][eE]"
             }
           }
         }

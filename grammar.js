@@ -82,16 +82,12 @@ const OBJECTS = [
 // should be highlighted in a different color.
 const SINGLE_TOKENS = [
   'drivethrough',
+  'nolighting',
   'noradar',
+  'noshadow',
   'passable',
   'ricochet',
   'shootthrough',
-  // A few single-word-tokens that aren't
-  // part of official objects.
-  'noflagrestriction',
-  'message',
-  'deathmessage',
-  'escapemessage',
 ]
 
 // A list of words that will be used as
