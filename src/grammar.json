@@ -148,15 +148,31 @@
         {
           "type": "ALIAS",
           "content": {
-            "type": "TOKEN",
-            "content": {
-              "type": "PREC",
-              "value": 1,
-              "content": {
-                "type": "PATTERN",
-                "value": "[zZ][oO][nN][eE][fF][lL][aA][gG]"
+            "type": "CHOICE",
+            "members": [
+              {
+                "type": "TOKEN",
+                "content": {
+                  "type": "PREC",
+                  "value": 1,
+                  "content": {
+                    "type": "PATTERN",
+                    "value": "[zZ][oO][nN][eE][fF][lL][aA][gG]"
+                  }
+                }
+              },
+              {
+                "type": "TOKEN",
+                "content": {
+                  "type": "PREC",
+                  "value": 1,
+                  "content": {
+                    "type": "PATTERN",
+                    "value": "[tT][eE][lL][eE][pP][oO][rR][tT][oO][nN]"
+                  }
+                }
               }
-            }
+            ]
           },
           "named": true,
           "value": "keyword"
@@ -592,6 +608,39 @@
                   "value": "[tT][eE][lL][eE][pP][oO][rR][tT]"
                 }
               }
+            },
+            {
+              "type": "TOKEN",
+              "content": {
+                "type": "PREC",
+                "value": 1,
+                "content": {
+                  "type": "PATTERN",
+                  "value": "[tT][eE][lL][eE][pP][oO][rR][tT][aA][tT][iI][oO][nN][oO][pP][tT][iI][oO][nN][sS]"
+                }
+              }
+            },
+            {
+              "type": "TOKEN",
+              "content": {
+                "type": "PREC",
+                "value": 1,
+                "content": {
+                  "type": "PATTERN",
+                  "value": "[tT][eE][lL][eE][pP][oO][rR][tT][pP][oO][iI][nN][tT]"
+                }
+              }
+            },
+            {
+              "type": "TOKEN",
+              "content": {
+                "type": "PREC",
+                "value": 1,
+                "content": {
+                  "type": "PATTERN",
+                  "value": "[tT][eE][lL][eE][pP][oO][rR][tT][zZ][oO][nN][eE]"
+                }
+              }
             }
           ]
         }
@@ -692,6 +741,50 @@
             "content": {
               "type": "PATTERN",
               "value": "[sS][hH][oO][oO][tT][tT][hH][rR][oO][uU][gG][hH]"
+            }
+          }
+        },
+        {
+          "type": "TOKEN",
+          "content": {
+            "type": "PREC",
+            "value": 1,
+            "content": {
+              "type": "PATTERN",
+              "value": "[gG][lL][oO][bB][aA][lL][tT][eE][lL][eE][pP][oO][rR][tT][aA][tT][iI][oO][nN]"
+            }
+          }
+        },
+        {
+          "type": "TOKEN",
+          "content": {
+            "type": "PREC",
+            "value": 1,
+            "content": {
+              "type": "PATTERN",
+              "value": "[aA][lL][lL][oO][wW][sS][aA][vV][eE][pP][oO][sS]"
+            }
+          }
+        },
+        {
+          "type": "TOKEN",
+          "content": {
+            "type": "PREC",
+            "value": 1,
+            "content": {
+              "type": "PATTERN",
+              "value": "[nN][oO][tT][eE][lL][eE][pP][oO][rR][tT][eE][rR][tT][oO][sS][aA][vV][eE][pP][oO][sS]"
+            }
+          }
+        },
+        {
+          "type": "TOKEN",
+          "content": {
+            "type": "PREC",
+            "value": 1,
+            "content": {
+              "type": "PATTERN",
+              "value": "[tT][eE][lL][eE][pP][oO][rR][tT][dD][iI][sS][rR][uU][pP][tT][sS][tT][eE][aA][mM][mM][aA][tT][eE][sS]"
             }
           }
         }

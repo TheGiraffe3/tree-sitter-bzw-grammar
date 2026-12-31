@@ -76,11 +76,15 @@ const OBJECTS = [
   'timeddeathzone', // timedDeathZones, Loymdayddaud
   'wwzone', // wwzones, official
   'teleport', // unreleased plugin, Loymdayddaud
+	'teleportationoptions', // Teleportation, Loymdayddaud
+	'teleportpoint', // Teleportation, Loymdayddaud
+	'teleportzone', // Teleportation, Loymdayddaud
 ]
 
 // A list of tokens that don't have a value and
 // should be highlighted in a different color.
 const SINGLE_TOKENS = [
+	// Official.
   'drivethrough',
   'nolighting',
   'noradar',
@@ -88,13 +92,21 @@ const SINGLE_TOKENS = [
   'passable',
   'ricochet',
   'shootthrough',
+  // Teleportation, by Loymdayddaud.
+  'globalteleportation',
+  'allowsavepos',
+  'noteleportertosavepos',
+  'teleportdisruptsteammates',
 ]
 
 // A list of words that will be used as
 // keywords instead of objects regardless
 // of the OBJECTS array.
 const KEYWORD_NOT_OBJECT = [
+  // Official.
   'zoneflag',
+	// Teleportation, by Loymdayddaud.
+	'teleporton',
 ]
 
 // The actual grammar.
@@ -137,7 +149,7 @@ export default grammar({
 
     object: $ => choice(
       alias(
-        ...KEYWORD_NOT_OBJECT.map(capitalize),
+        choice(...KEYWORD_NOT_OBJECT.map(capitalize)),
         $.keyword,
       ),
       choice(
